@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="sort viewer/sort viewer.vcxproj" Id="192f7204-a254-41ce-8b7c-1aeb673887a0" />
+</Solution>
