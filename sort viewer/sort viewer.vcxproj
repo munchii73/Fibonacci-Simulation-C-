@@ -24,6 +24,7 @@
     <ProjectGuid>{192f7204-a254-41ce-8b7c-1aeb673887a0}</ProjectGuid>
     <RootNamespace>sortviewer</RootNamespace>
     <WindowsTargetPlatformVersion>10.0</WindowsTargetPlatformVersion>
+    <ProjectName>Fibonacci</ProjectName>
   </PropertyGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
   <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" Label="Configuration">
